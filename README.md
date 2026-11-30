@@ -88,5 +88,5 @@ When reading or generating Shihan script:
    - Tier 2 V = 0xE047 + v_index
    - Tier 3 V = 0xE04C + v_index
 4. Do not place neutral punctuation (! ? . ,) immediately adjacent to Shihan characters.
-*Spec & encoding architecture refined in collaboration with Google AI.*
+*Instruction made with help of Google AI for better understanding to other AI chat generations*
 -->
